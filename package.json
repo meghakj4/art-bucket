@@ -1,0 +1,24 @@
+{
+  "name": "art-bucket",
+  "module": "index.ts",
+  "author": "megha",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --import=tsx --watch src/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "tsx": "^4.20.4"
+  }
+}
